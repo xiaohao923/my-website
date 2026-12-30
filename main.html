@@ -1,206 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>xiaohao的個人網站 - 更新紀錄</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Noto+Sans+TC&display=swap" rel="stylesheet" />
-  <style>
-    /* 重設與全局 */
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      padding: 40px 20px;
-      background: #0d0d20;
-      color: #eee;
-      font-family: "Noto Sans TC", "Orbitron", sans-serif;
-      max-width: 700px;
-      margin-left: auto;
-      margin-right: auto;
-      user-select: none;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* 導航欄 */
-    nav {
-      text-align: center;
-      margin-bottom: 40px;
-    }
-    nav a {
-      color: #66ffff;
-      font-weight: 700;
-      text-decoration: none;
-      margin: 0 18px;
-      font-family: "Orbitron", sans-serif;
-      font-size: 1.1rem;
-      padding: 6px 12px;
-      border-radius: 6px;
-      transition: all 0.3s ease;
-      box-shadow: 0 0 8px #66ffff66;
-      user-select: text;
-    }
-    nav a:hover {
-      color: #bb33ff;
-      box-shadow: 0 0 12px #bb33ff;
-      transform: scale(1.1);
-    }
-
-    /* 主標題 */
-    h1 {
-      font-family: "Orbitron", sans-serif;
-      font-size: 3rem;
-      text-align: center;
-      margin-bottom: 50px;
-      background: linear-gradient(45deg, #33ccff, #9933ff);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      text-shadow:
-        0 0 8px #33ccff,
-        0 0 20px #9933ff,
-        0 0 30px #bb33ff;
-      animation: neonPulse 3s ease-in-out infinite;
-      user-select: text;
-    }
-    @keyframes neonPulse {
-      0%, 100% {
-        text-shadow:
-          0 0 6px #33ccff,
-          0 0 14px #9933ff,
-          0 0 26px #bb33ff;
-      }
-      50% {
-        text-shadow:
-          0 0 12px #33ccff,
-          0 0 28px #9933ff,
-          0 0 40px #bb33ff;
-      }
-    }
-
-    /* 區塊背景 */
-    section {
-      background: #14142b;
-      border-radius: 16px;
-      padding: 30px 40px;
-      box-shadow:
-        0 0 20px #6600ccaa,
-        inset 0 0 30px #220066cc;
-      backdrop-filter: blur(8px);
-      color: #ddd;
-      user-select: text;
-    }
-
-    /* 更新列表 */
-    ul.updates {
-      list-style: none;
-      padding-left: 0;
-      margin: 0;
-    }
-    ul.updates li {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      padding: 16px 0;
-      border-bottom: 1px solid #33007744;
-      font-size: 1.2rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      color: #eee;
-      transition: color 0.3s ease;
-      cursor: default;
-    }
-    ul.updates li:last-child {
-      border-bottom: none;
-    }
-    ul.updates li:hover {
-      color: #bb33ff;
-      text-shadow: 0 0 12px #bb33ff;
-    }
-
-    /* 日期部分 */
-    ul.updates li span.date {
-      display: inline-block;
-      min-width: 110px;
-      font-family: "Orbitron", sans-serif;
-      font-weight: 700;
-      color: #33ccff;
-      text-shadow: 0 0 6px #33ccff;
-      margin-right: 24px;
-    }
-
-    /* 螢光底線特效 */
-    ul.updates li::before {
-      content: "";
-      display: inline-block;
-      width: 6px;
-      height: 24px;
-      margin-right: 16px;
-      border-radius: 3px;
-      background: linear-gradient(180deg, #33ccff, #bb33ff);
-      box-shadow:
-        0 0 8px #33ccff,
-        0 0 12px #bb33ff;
-      transition: background 0.3s ease;
-    }
-    ul.updates li:hover::before {
-      background: linear-gradient(180deg, #bb33ff, #33ccff);
-      box-shadow:
-        0 0 14px #bb33ff,
-        0 0 18px #33ccff;
-    }
-
-    /* 手機自適應 */
-    @media screen and (max-width: 480px) {
-      body {
-        padding: 20px 10px;
-        max-width: 100%;
-        margin: 20px auto;
-      }
-      nav {
-        margin-bottom: 30px;
-      }
-      nav a {
-        display: inline-block;
-        margin: 8px 10px;
-        font-size: 0.9rem;
-        padding: 5px 8px;
-      }
-      h1 {
-        font-size: 2.2rem;
-        margin-bottom: 40px;
-      }
-      section {
-        padding: 20px 20px;
-        border-radius: 12px;
-      }
-      ul.updates li {
-        font-size: 1rem;
-        padding: 12px 0;
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      ul.updates li span.date {
-        min-width: 100%;
-        margin-bottom: 6px;
-        font-size: 0.95rem;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="記錄本站新增的頁面、內容與版面調整。">
+  <title>更新紀錄｜Xiaohao</title>
+  <link rel="icon" href="1920A1D0-7F36-41F0-BCA7-88605FC45C2B.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">回到首頁</a>
-  </nav>
-
-  <h1>更新紀錄</h1>
-  <section>
-    <ul class="updates">
-      <li><span class="date">2025/05/26</span>開版</li>
-      <li><span class="date">2025/05/30</span>新增 weplay 價目表</li>
-      <li><span class="date">2025/06/10</span>版面全部美化</li>
-    </ul>
-  </section>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Xiaohao</a>
+      <nav aria-label="主要導覽">
+        <ul>
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="about.html">關於我</a></li>
+          <li><a href="discord.html">群組介紹</a></li>
+          <li><a href="SAHN.html">群組規定</a></li>
+          <li><a href="data.html">活動公告</a></li>
+          <li><a href="contact.html">聯絡我</a></li>
+          <li><a href="main.html" aria-current="page">更新紀錄</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="container">
+    <div class="intro">
+      <h1>更新紀錄</h1>
+      <p>記錄本站新增的頁面、內容與版面調整。</p>
+    </div>
+    <section class="panel"><h2>網站改版</h2><p>統一全站導覽與手機版面，重寫首頁、個人介紹、群組資訊、活動和聯絡頁，並新增獨立的群組規定頁。</p></section><section class="panel"><h2>歷史紀錄</h2><ul class="timeline">
+    <li><time datetime="2025-06-10">2025/06/10</time> 全站版面美化</li>
+    <li><time datetime="2025-05-30">2025/05/30</time> 新增 WePlay 價目表</li>
+    <li><time datetime="2025-05-26">2025/05/26</time> 網站開站</li>
+    </ul></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">© Xiaohao</div>
+  </footer>
 </body>
 </html>
