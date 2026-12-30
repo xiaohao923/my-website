@@ -1,197 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>xiaohao的個人網站 - 首頁</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/png" href="1920A1D0-7F36-41F0-BCA7-88605FC45C2B.png" />
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Orbitron', sans-serif;
-      background: radial-gradient(ellipse at bottom, #0d1b2a 0%, #000000 100%);
-      color: #00ffee;
-      overflow-x: hidden;
-    }
-    body::before {
-      content: '';
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw; height: 100vh;
-      background: url('https://assets.codepen.io/1462889/stars.svg') repeat-y;
-      animation: moveStars 100s linear infinite;
-      z-index: -1;
-    }
-    @keyframes moveStars {
-      from {transform: translateY(0);}
-      to {transform: translateY(-1000px);}
-    }
-    nav {
-      text-align: center;
-      margin-top: 20px;
-    }
-    nav a {
-      margin: 0 12px;
-      color: #00ffee;
-      text-decoration: none;
-      font-weight: 700;
-      text-shadow: 0 0 8px #00ffee;
-      transition: color 0.3s ease, text-shadow 0.3s ease;
-      user-select: text;
-    }
-    nav a:hover {
-      color: #fff;
-      text-shadow: 0 0 12px #0ff;
-    }
-    header {
-      text-align: center;
-      margin: 60px 20px 40px;
-    }
-    header h1 {
-      font-weight: 700;
-      font-size: 3rem;
-      animation: glow 2s ease-in-out infinite alternate;
-      user-select: text;
-    }
-    @keyframes glow {
-      from { text-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
-      to { text-shadow: 0 0 20px #0ff, 0 0 30px #0ff; }
-    }
-    .discord-link {
-      display: inline-block;
-      background: #00ffee;
-      color: #000;
-      padding: 10px 20px;
-      margin-right: 12px;
-      border-radius: 8px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: background-color 0.3s, color 0.3s;
-      box-shadow: 0 0 15px #00ffee;
-      user-select: text;
-    }
-    .discord-link:last-child {
-      margin-right: 0;
-    }
-    .discord-link:hover {
-      background: #0ff;
-      color: black;
-    }
-    section {
-      max-width: 700px;
-      margin: 0 auto;
-      background-color: rgba(0, 0, 0, 0.6);
-      padding: 30px;
-      border-radius: 15px;
-      box-shadow: 0 0 20px #00ffee;
-    }
-    section p {
-      font-size: 1.2rem;
-      margin: 1em 0;
-      text-shadow: 0 0 8px #0ff;
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-      user-select: text;
-    }
-    section p.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .views {
-      text-align: center;
-      font-size: 1.1rem;
-      margin-top: 30px;
-      color: #88f6f6;
-      text-shadow: 0 0 6px #00ffee;
-      user-select: text;
-    }
-    .quote {
-      font-size: 1.2rem;
-      margin-top: 40px;
-      text-align: center;
-      color: #fff;
-      font-style: italic;
-      text-shadow: 0 0 10px #00ffee;
-      user-select: text;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="嗨，我是 Xiaohao。這裡收錄我的個人介紹、Discord 社群資訊和網站更新。">
+  <title>Xiaohao 的個人網站</title>
+  <link rel="icon" href="1920A1D0-7F36-41F0-BCA7-88605FC45C2B.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">首頁</a>
-    <a href="about.html">關於我</a>
-    <a href="contact.html">聯絡我</a>
-    <a href="discord.html">群組介紹</a>
-    <a href="SAHN.html">群組規定</a>
-    <a href="data.html">目前活動</a>
-    <a href="main.html">更新紀錄</a>
-  </nav>
-
-  <header>
-    <h1>Xiaohao</h1>
-    <a href="https://discord.gg/goldflower" target="_blank" class="discord-link" rel="noopener noreferrer">加入我的 Discord 群組</a>
-    <a href="https://www.instagram.com/xiaohao_923/" target="_blank" class="discord-link" rel="noopener noreferrer">Follow IG</a>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Xiaohao</a>
+      <nav aria-label="主要導覽">
+        <ul>
+          <li><a href="index.html" aria-current="page">首頁</a></li>
+          <li><a href="about.html">關於我</a></li>
+          <li><a href="discord.html">群組介紹</a></li>
+          <li><a href="SAHN.html">群組規定</a></li>
+          <li><a href="data.html">活動公告</a></li>
+          <li><a href="contact.html">聯絡我</a></li>
+          <li><a href="main.html">更新紀錄</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-
-  <section>
-    <h2 style="text-align:center; font-size: 2rem; text-shadow: 0 0 10px #0ff;">Hi!</h2>
-    <p>拐到一個萌妹砸了<p>
-    <p>3y愛吃棒棒糖🍭</p>
-    <p>這邊已廢掉了</p>
-  </section>
-
-  <div class="quote">
-    「人生只是一場遊戲 有時輸有時贏 但不管如何隊友總是會變得。」
-  </div>
-
-  <div class="views">
-    👀 目前瀏覽次數：<span id="viewCount">載入中...</span>
-  </div>
-
-  <script>
-    (async () => {
-      const binId = '6831d0a38561e97a501aed41';
-      const apiKey = '$2a$10$rUTs2dmXhZK3L31uvEbzH.dh9A2kIdYTwfQF3JG/LejqcXbfttTlK';
-      const url = `https://api.jsonbin.io/v3/b/${binId}`;
-      const viewElement = document.getElementById('viewCount');
-
-      try {
-        const getRes = await fetch(url + '/latest', {
-          headers: { 'X-Master-Key': apiKey }
-        });
-        const data = await getRes.json();
-        const currentViews = data.record.views || 0;
-        const newViews = currentViews + 1;
-        viewElement.textContent = newViews;
-        await fetch(url, {
-          method: 'PUT',
-          headers: {
-            'Content-Type': 'application/json',
-            'X-Master-Key': apiKey
-          },
-          body: JSON.stringify({ views: newViews })
-        });
-      } catch (error) {
-        console.error('讀取失敗', error);
-        viewElement.textContent = '載入失敗';
-      }
-    })();
-
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('section p').forEach(p => {
-      observer.observe(p);
-    });
-  </script>
+  <main id="content" class="container">
+    <div class="intro">
+      <h1>Xiaohao 的個人網站</h1>
+      <p>嗨，我是 Xiaohao。這裡收錄我的個人介紹、Discord 社群資訊和網站更新。</p>
+    </div>
+    <div class="actions"><a href="https://discord.gg/goldflower" class="button">加入 Discord</a><a href="about.html" class="button">認識我</a></div><div class="grid"><section class="panel"><h2>零號之地</h2><p>找朋友一起玩遊戲，或了解社群的 Minecraft 伺服器與 Discord Bot 代寫服務。</p><a href="discord.html">查看群組介紹</a></section>
+    <section class="panel"><h2>活動公告</h2><p>查看零號之地曾公布的活動和入群福利。</p><a href="data.html">瀏覽活動公告</a></section>
+    <section class="panel"><h2>聯絡我</h2><p>有問題、合作想法，或想聊聊 Discord Bot？歡迎來找我。</p><a href="contact.html">查看聯絡方式</a></section></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">© Xiaohao</div>
+  </footer>
 </body>
 </html>
